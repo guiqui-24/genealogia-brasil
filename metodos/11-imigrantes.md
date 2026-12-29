@@ -66,7 +66,7 @@ A [certidão de naturalização](https://www.gov.br/pt-br/servicos/obter-certida
 | País | Comece por |
 |---|---|
 | Portugal | [Digitarq](https://digitarq.arquivos.pt), [tombo.pt](https://tombo.pt) (acha os livros de cada freguesia), [Nós, Portugueses](https://nosportugueses.pt/pt/paroquiais), [Repositório Genealógico Nacional](https://porgener.csarmento.uminho.pt/) (famílias já montadas, em poucas regiões). [Passaportes](#portugal-o-registro-de-passaporte) nos arquivos distritais e na [base do CEPESE](https://www.remessas.cepese.pt/remessas/mod/itsdatabase/view.php?n=1&v=1). Falta o batismo? [Anos quase vazios](#portugal-o-livro-de-batismo-tem-anos-quase-vazios) |
-| Itália | [Portale Antenati](https://antenati.cultura.gov.it), registro civil por província, grátis e sem login. [Passo a passo](#itália-descobrir-o-comune-e-usar-o-portale-antenati). Não sabe a província? [Mapa de sobrenomes](#itália-em-que-província-começar-pelo-mapa-de-sobrenomes). Província de Pádua: [no FamilySearch](#itália-registro-civil-de-pádua-no-familysearch-com-imagem) |
+| Itália | [Portale Antenati](https://antenati.cultura.gov.it), registro civil por província, grátis e sem login. [Passo a passo](#itália-descobrir-o-comune-e-usar-o-portale-antenati). Não sabe a província? [Mapa de sobrenomes](#itália-em-que-província-começar-pelo-mapa-de-sobrenomes). Não sabe o comune, ou ele não tem livro? [Busca por nome](#itália-a-busca-por-nome-do-antenati-e-o-comune-sem-livro). Província de Pádua: [no FamilySearch](#itália-registro-civil-de-pádua-no-familysearch-com-imagem) |
 | França: Córsega | [Arquivo da ilha](#frança-registro-civil-da-córsega), registro civil por comuna, grátis e sem cadastro |
 | Bélgica | [Registro civil por aldeia](#bélgica-registro-civil-por-aldeia), de 1796 a 1900, com lista de nomes por ano. Grátis, com conta |
 | Espanha | Registro civil da vila, de 1871 em diante, e o arquivo da diocese. [Passo a passo](#espanha-por-onde-começar). [E se a diocese não está no FamilySearch?](#espanha-a-diocese-não-está-no-familysearch) |
@@ -277,7 +277,34 @@ Exemplo inventado: Serafina Imbuia nasceu em 1871 na Vila do Cedro. O endereço 
 
 Escrito por [brunomartinsmv](https://github.com/brunomartinsmv), no [PR 27](https://github.com/jotage0410/genealogia-brasil/pull/27). Em 27/12/2026 ele viu quais endereços abrem.
 
-No mesmo dia testamos numa pesquisa de verdade, num comune pequeno do sul: nascimentos e casamentos de 1876 a 1909, achados livro por livro e lidos na imagem. Num livro de 29 páginas, abrimos 14 pelo endereço: 9 vieram na primeira vez, 3 na segunda e 2 não abriram. **Falta testar a busca por nome (*Cerca nei nomi*).** Se você fizer, conte o que deu. Dica de [rodrigoleonessa](https://github.com/rodrigoleonessa), no [PR 62](https://github.com/jotage0410/genealogia-brasil/pull/62).
+No mesmo dia testamos numa pesquisa de verdade, num comune pequeno do sul: nascimentos e casamentos de 1876 a 1909, achados livro por livro e lidos na imagem. Num livro de 29 páginas, abrimos 14 pelo endereço: 9 vieram na primeira vez, 3 na segunda e 2 não abriram. A busca por nome (*Cerca nei nomi*) foi testada depois: veja [a seção seguinte](#itália-a-busca-por-nome-do-antenati-e-o-comune-sem-livro). Dica de [rodrigoleonessa](https://github.com/rodrigoleonessa), no [PR 62](https://github.com/jotage0410/genealogia-brasil/pull/62).
+
+### Itália: a busca por nome do Antenati, e o comune sem livro
+Serve em duas horas: quando você tem um sobrenome pouco comum e não sabe o comune, e quando sabe o comune, mas o portal não mostra os livros dele.
+
+**1. Procure o sobrenome no país todo.**
+1. No [Portale Antenati](https://antenati.cultura.gov.it), abra **Cerca nei nomi** e escreva só o sobrenome, na grafia italiana. Deixe o lugar vazio.
+2. Anote o comune e o ano de cada resultado. Muitos em dois ou três comuni vizinhos? Comece por eles.
+3. Procure ali os pais e os irmãos de quem emigrou, e abra o livro para conferir.
+4. Repita com outras grafias. A [regra de quem faz o índice](https://antenati.cultura.gov.it/wp-content/uploads/2024/07/Linee-guida-indicizzazione_20240709.pdf?lang=it) é copiar o nome como está no papel, com o erro junto. A mulher entra primeiro com o sobrenome de solteira.
+
+O [mapa de sobrenomes](#itália-em-que-província-começar-pelo-mapa-de-sobrenomes) mostra as famílias de hoje. Esta busca mostra os registros da época.
+
+**2. O zero não prova nada.** O próprio portal diz que [só a minoria dos livros](https://antenati.cultura.gov.it/the-site/instructions/?lang=en) está no índice de nomes. Veja se o comune tem livro daquele ano em **Esplora gli archivi**. Tem? Folheie.
+
+**3. O comune não tem livro nenhum, ou faltam anos?**
+1. Procure o casal nos comuni vizinhos. O casamento pode estar no da noiva.
+2. Em **Esplora gli archivi**, veja se o Archivio di Stato diz guardar aqueles anos. Diz, e a foto não está no portal? Segundo as [perguntas do portal, em português](https://antenati.cultura.gov.it/wp-content/uploads/2024/08/FAQ_por-1.pdf), o livro deve estar sendo digitalizado: escreva ao arquivo.
+3. O arquivo não guarda aqueles anos? As mesmas perguntas mandam escrever ao arquivo histórico do município.
+4. O ano é recente? O portal [só publica](https://antenati.cultura.gov.it/the-site/instructions/?lang=en) nascimento com 100 anos ou mais, e casamento e óbito com 70 ou mais.
+
+**4. No índice do fim do livro, procure o noivo.** Nos livros de casamento que abrimos, o índice do ano trazia um nome só por casamento, e parecia ser o do homem. Só sabe o nome da noiva? Leia os atos um por um.
+
+Exemplo inventado: ninguém sabe de onde veio Bento Curiolo. A busca só por `Curiolo` traz dezenas de registros, quase todos em três comuni vizinhos. Num deles há um filho de Simone Curiolo e Rita Imbuia, os pais de Bento. O casamento dos dois não está ali, porque Rita era do comune ao lado. No índice de lá, ele aparece na letra C, de Curiolo, e não na I.
+
+*Engana* de três jeitos. Os resultados se juntam onde o índice já foi feito, e não só onde a família morava. Sobrenome comum traz gente demais. E nome igual é pista: confira os pais na imagem.
+
+Testado em 23/12/2026, no navegador, sem login. Um sobrenome raro trouxe 75 resultados, a maioria em três comuni do nordeste, e entre eles um filho já conhecido do casal procurado. Vimos esse só no índice. Num comune do norte, o nome deu zero, e o portal também não mostrou livro nenhum de lá. No comune vizinho havia casamentos de 1866 a 1868 e nada de 1869 a 1876; lemos os sete atos de um ano e o índice dos outros dois, e o casal não apareceu. As regras de publicação e a quem escrever, só lemos: não fizemos nenhum pedido. Dica de [guiqui-24](https://github.com/guiqui-24).
 
 ### Itália: em que província começar, pelo mapa de sobrenomes
 Serve quando a família só lembra do sobrenome, e para comparar grafias. O [Cognomix](https://www.cognomix.it/mappe-dei-cognomi-italiani/ROSSI) mostra quantas famílias de cada sobrenome há **hoje** em cada região e província.
